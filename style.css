@@ -1,0 +1,235 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #e8d5f5, #fce4ec, #dbeafe);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 25px;
+}
+
+.container {
+    background: white;
+    width: 100%;
+    max-width: 600px;
+    padding: 35px;
+    border-radius: 20px;
+    box-shadow: 0 10px 35px rgba(0, 0, 0, 0.12);
+}
+
+header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+header h1 {
+    color: #7040a0;
+    font-size: 32px;
+    margin-bottom: 12px;
+}
+
+.welcome {
+    color: #e75480;
+    font-size: 20px;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+.subtitle {
+    color: #777;
+    font-size: 14px;
+}
+
+#form {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 25px;
+}
+
+#text {
+    flex: 1;
+    min-width: 0;
+    padding: 14px;
+    border: 2px solid #e2d3f0;
+    border-radius: 10px;
+    outline: none;
+    font-size: 15px;
+}
+
+#text:focus {
+    border-color: #9b59b6;
+}
+
+button {
+    cursor: pointer;
+    border: none;
+    font-size: 14px;
+    transition: 0.2s;
+}
+
+.add-btn {
+    background: #8950b5;
+    color: white;
+    padding: 14px 18px;
+    border-radius: 10px;
+    font-weight: bold;
+}
+
+.add-btn:hover {
+    background: #693a91;
+}
+
+.task-info {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+    color: #7040a0;
+    font-weight: bold;
+}
+
+#clearCompleted {
+    background: #ffe5ec;
+    color: #d63368;
+    padding: 9px 12px;
+    border-radius: 8px;
+}
+
+#clearCompleted:hover {
+    background: #ffd1df;
+}
+
+.filters {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    margin-bottom: 22px;
+}
+
+.filter {
+    padding: 9px 20px;
+    border-radius: 20px;
+    background: #f1eafa;
+    color: #7040a0;
+}
+
+.filter:hover {
+    background: #e2d1f3;
+}
+
+.filter.active {
+    background: #8950b5;
+    color: white;
+}
+
+#list {
+    list-style: none;
+}
+
+#list li {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    background: #faf7fd;
+    padding: 14px;
+    border-radius: 10px;
+    margin-bottom: 12px;
+    border: 1px solid #eee5f5;
+}
+
+#list li span {
+    flex: 1;
+    overflow-wrap: anywhere;
+    color: #444;
+    font-size: 15px;
+}
+
+#list li.done span {
+    text-decoration: line-through;
+    color: #999;
+}
+
+.task-action {
+    padding: 8px 12px;
+    border-radius: 7px;
+    color: white;
+}
+
+.toggle-btn {
+    background: #36a879;
+}
+
+.toggle-btn:hover {
+    background: #23845d;
+}
+
+.delete-btn {
+    background: #e85d75;
+}
+
+.delete-btn:hover {
+    background: #c93e59;
+}
+
+#emptyMessage {
+    text-align: center;
+    color: #999;
+    padding: 25px 5px;
+    display: none;
+}
+
+footer {
+    text-align: center;
+    margin-top: 30px;
+    padding-top: 20px;
+    border-top: 1px solid #eee;
+    color: #999;
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+@media (max-width: 500px) {
+    .container {
+        padding: 22px 16px;
+    }
+
+    header h1 {
+        font-size: 26px;
+    }
+
+    #form {
+        flex-direction: column;
+    }
+
+    .add-btn {
+        width: 100%;
+    }
+
+    #list li {
+        flex-wrap: wrap;
+    }
+
+    #list li span {
+        min-width: 100%;
+    }
+
+    .task-info {
+        gap: 10px;
+        font-size: 13px;
+    }
+
+    .filters {
+        gap: 7px;
+    }
+
+    .filter {
+        padding: 8px 15px;
+    }
+}
